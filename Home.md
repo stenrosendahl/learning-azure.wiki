@@ -1,1 +1,1 @@
-Welcome to the learning-azure wiki!
+Welcome to the learning-azure wiki, testing!
